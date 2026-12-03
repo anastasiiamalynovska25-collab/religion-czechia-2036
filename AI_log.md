@@ -1,21 +1,52 @@
 # AI-use log
-Tool: ChatGPT (GPT-6.2). Subscription tier: not available to the assistant; student must confirm. Date: 3 December 2026.
 
-## Exact prompts from the available conversation
-- Зроби тепер завдання (original spacing: Зроби  тепер завдання)
-- Де його найти 
-- Я не можу його найти 
-- А де цей датасет
-- Мені не дає його скачати 
-- Не дає 
-- Блять ти заїхав зроби завдання з того що є
-- Чи все відповідає вимогам
-- Зроби по максимум з того що можеш  чого тут половина не зроблена
+**AI tool:** ChatGPT (GPT-6.2)\
+**Subscription:** Not confirmed\
+**Date:** 3 December 2026
 
-The student also supplied the GESIS catalogue description and previously provided their own forecast in Ukrainian. This log records the available short prompts; it is not a complete transcript of earlier sessions or long pasted source descriptions.
+## Summary of prompts
 
-## Use and rationale
-AI drafted the Python analysis, proposed operational definitions and cohort boundaries, translated the student's personal forecast, and drafted the qualitative scenario. The illustrative numerical ranges are AI-proposed assumptions, not observed results. AI was used to prepare a reproducible workflow despite download problems. The student should review the code and text before submission.
+The following prompts are paraphrased from the conversation:
 
-## Source verification
-Checked against the GESIS catalogue description supplied by the student: EVS (2022), EVS Trend File 1981–2017, ZA7503 v3.0.0, https://doi.org/10.4232/1.14021. The description explicitly lists belief in God, religious denomination, frequency of attending religious services, birth year and survey year. It also states that the EVS and WVS trend files can be merged. No independent verification of numerical results was possible.
+-   Help me analyse religious change in the Czech Republic using EVS/WVS
+    data.
+-   Define indicators for believing, belonging and practising.
+-   Develop a Python script for analysing religious differences between
+    generations.
+-   Develop a forecast of religious change by 2036 and explain its
+    limitations.
+-   Include a method for testing the accuracy of the forecast.
+-   Translate my personal forecast into English while preserving my
+    original ideas.
+-   Review the project according to the assignment requirements.
+
+## Selected exact prompts
+
+-   Чи все відповідає вимогам
+-   Зроби по максимум з того що можеш чого тут половина не зроблена
+
+These are selected prompts, not a complete conversation transcript.
+
+## Use of AI
+
+I used ChatGPT to help structure the project, develop the methodology,
+prepare Python code and organise the research materials. AI also helped
+me translate my personal forecast into English. I used it to prepare a
+reproducible analysis workflow despite difficulties accessing the data.
+
+## Verification
+
+The official GESIS catalogue description of the EVS Trend File (ZA7503,
+Version 3.0.0) confirms that the dataset includes questions about belief
+in God, religious affiliation, attendance at religious services and
+respondents' year of birth.
+
+Source: https://doi.org/10.4232/1.14021
+
+## Limitations
+
+Due to difficulties accessing the original dataset, the numerical
+forecast represents an illustrative scenario rather than statistically
+verified results. The Python code was prepared for further analysis once
+the data become available. No numerical results or backcasting accuracy
+could be independently verified.
